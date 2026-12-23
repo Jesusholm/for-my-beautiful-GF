@@ -164,4 +164,4 @@ function frameLoop(now){
   if(pre.textContent!==text)pre.textContent=text;
   requestAnimationFrame(frameLoop)}
 requestAnimationFrame(frameLoop);
-</script></body></html>
+</script><audio id="bgMusic" src="./song.mp3" preload="auto"></audio><script>(()=>{const m=document.getElementById('bgMusic'),t=95;let d=false;const s=()=>{if(m&&m.duration>t)m.currentTime=t;};m.addEventListener('loadedmetadata',s);const p=async()=>{if(d)return;s();try{await m.play();d=true;}catch(_){}};['pointerdown','keydown'].forEach(e=>document.addEventListener(e,p,{passive:true}));})();</script></body></html>
